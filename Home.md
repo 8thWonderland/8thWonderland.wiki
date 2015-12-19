@@ -4,4 +4,4 @@
 Workflows
 ---------
 
-* [Validate an User Story](us_validation.md)
+* [Validate an User Story](US-Validation.md)
