@@ -32,9 +32,9 @@ It will be easier to recognize your work with this workflow.
 
 When your work is done, push it to your repository :
 
-``shell
+```shell
 git push origin HEAD
-``
+```
 
 When its done, create a merge request from your repository branch to the ``develop`` branch of the 8thWonderland repository.
 
